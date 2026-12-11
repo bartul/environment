@@ -3,6 +3,8 @@ ms-dotnettools.csdevkit # Higher-level C# project, solution, testing, and IDE to
 ms-dotnettools.vscode-dotnet-runtime # .NET SDK and runtime installer used by .NET-related VS Code tooling.
 Ionide.Ionide-fsharp # F# language support, project tooling, and editor integration.
 redhat.vscode-yaml # YAML language support, validation, formatting, and Kubernetes schema help.
+redhat.vscode-xml # XML language support with formatting, XSD/DTD validation, and completion.
+ms-vscode.PowerShell # PowerShell language support, debugging, and integrated console.
 
 dbaeumer.vscode-eslint # ESLint diagnostics and fixes for JavaScript and TypeScript.
 DavidAnson.vscode-markdownlint # Markdown linting and style checking.
@@ -19,8 +21,6 @@ ms-azuretools.vscode-azureresourcegroups # Browse and manage Azure resources fro
 
 humao.rest-client # Send HTTP requests from plain text request files.
 
-ms-vsliveshare.vsliveshare # Real-time collaborative editing and debugging sessions.
-
 vscode-icons-team.vscode-icons # File and folder icon theme.
 streetsidesoftware.code-spell-checker # Source-code-aware spell checking.
 EditorConfig.EditorConfig # EditorConfig formatting rules support.
@@ -31,6 +31,7 @@ GitHub.vscode-pull-request-github # GitHub pull request and issue review integra
 WallabyJs.quokka-vscode # JavaScript and TypeScript scratchpad execution.
 Anthropic.claude-code # Claude Code integration for using Anthropic's coding assistant inside VS Code.
 openai.chatgpt # OpenAI Codex coding agent integration for VS Code.
+openai.codex-audio # Microphone support for Codex dictation; bundled in the openai.chatgpt extension pack.
 
 AndenetAlexander.vim-cheatsheet # Vim cheatsheet reference inside VS Code.
 vintharas.learn-vim # Interactive Vim learning lessons inside VS Code.
