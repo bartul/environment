@@ -30,6 +30,18 @@ For current install options and platform requirements, see the official Homebrew
 
 https://docs.brew.sh/Installation
 
+## Third-Party Taps
+
+Homebrew only loads formulae and casks from non-official taps after they have been trusted, and a Brewfile cannot declare trust. If `brew bundle` stops with `Refusing to load ... from untrusted tap`, trust the package and run the install again:
+
+```sh
+brew trust --cask megamansec/tap/magic-switch
+```
+
+Third-party packages currently used by `Brewfile`:
+
+- `megamansec/tap/magic-switch` — switches Bluetooth peripherals between Macs
+
 ## Install From The Brewfiles
 
 From the repository root, install command-line tools, casks, and fonts:
