@@ -12,15 +12,15 @@
 
     // Enables font ligatures
     "editor.fontLigatures": true,
- 
+
     // Controls visibility of the glyph margin
-	"editor.glyphMargin": true,
-    
+    "editor.glyphMargin": true,
+
     // Controls if the editor shows reference information for the modes that support it
     "editor.codeLens": false,
 
-     // The number of spaces a tab is equal to. This setting is overriden based on the file contents when `editor.detectIndentation` is on.
-     "editor.tabSize": 4,
+    // The number of spaces a tab is equal to. This setting is overriden based on the file contents when `editor.detectIndentation` is on.
+    "editor.tabSize": 4,
 
     // Insert spaces when pressing Tab. This setting is overriden based on the file contents when `editor.detectIndentation` is on.
     "editor.insertSpaces": true,
@@ -28,8 +28,7 @@
     // When opening a file, `editor.tabSize` and `editor.insertSpaces` will be detected based on the file contents.
     "editor.detectIndentation": true,
 
-
-"editor.minimap.enabled": false,
+    "editor.minimap.enabled": false,
 
     // Controls auto save of dirty files. Accepted values:  'off', 'afterDelay', 'onFocusChange' (editor loses focus), 'onWindowChange' (window loses focus). If set to 'afterDelay', you can configure the delay in 'files.autoSaveDelay'.
     "files.autoSave": "afterDelay",
@@ -50,14 +49,15 @@
     "workbench.preferredDarkColorTheme": "Solarized Dark",
     "workbench.colorTheme": "Solarized Dark",
     "workbench.iconTheme": "vscode-icons",
+    "vsicons.dontShowNewVersionMessage": true,
     "workbench.startupEditor": "none",
     "breadcrumbs.enabled": false,
-    
+
     // Customizes which terminal application to run on OS X.
     "terminal.external.osxExec": "/opt/homebrew/bin/fish",
 
     "security.workspace.trust.untrustedFiles": "open",
-    
+
     // Controls the font family of the terminal, this defaults to editor.fontFamily's value.
     "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font, Fira Code, Cascadia Code, Menlo for Powerline, Consolas",
     "terminal.integrated.fontSize": 14,
@@ -85,8 +85,8 @@
             "icon": "terminal-powershell"
         }
     },
-    "editor.formatOnType": true,
 
+    "editor.formatOnType": true,
     "editor.renderWhitespace": "selection",
     "workbench.activityBar.location": "hidden",
     "workbench.layoutControl.enabled": false,
@@ -94,13 +94,17 @@
     "workbench.editor.editorActionsLocation": "hidden",
     "workbench.secondarySideBar.defaultVisibility": "hidden",
     "editor.guides.indentation": false,
-    "editor.stickyScroll.enabled": true,
-    "editor.stickyScroll.maxLineCount": 5,
     "comments.visible": false,
     "files.associations": {
         "*.fs": "fsharp",
         "*.gotmpl": "yaml",
         "*.yaml": "yaml"
+    },
+    "files.exclude": {
+        "**/bin": true,
+        "**/obj": true,
+        "**/.idea": true,
+        "**/.ionide": true
     },
     "yaml.disableSchemaDetection": [
         "**/.github/workflows/*.yml",
@@ -112,10 +116,13 @@
     ],
     "go.toolsManagement.autoUpdate": true,
     "github.copilot.enable": {
-        "*": true,
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
         "scminput": false
     },
-    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.nextEditSuggestions.eagerness": "low",
     "FSharp.enableTouchBar": false,
     "FSharp.lineLens.enabled": "always",
     "FSharp.inlineValues.enabled": true,
@@ -142,4 +149,13 @@
     },
     "redhat.telemetry.enabled": false,
     "cSpell.language": "en-GB",
+    "cSpell.userWords": [
+        "contentfiles",
+        "datasources",
+        "Expecto",
+        "otel",
+        "otlp",
+        "Remindable",
+        "Xunit"
+    ]
 }
