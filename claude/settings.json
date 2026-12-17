@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet test:*)",
+      "Bash(dotnet build:*)",
+      "Bash(gh pr view:*)"
+    ],
+    "defaultMode": "auto"
+  },
+  "model": "sonnet",
+  "statusLine": {
+    "type": "command",
+    "command": "input=$(cat); model=$(echo \"$input\" | jq -r '.model.display_name // \"?\"'); full_dir=$(echo \"$input\" | jq -r '.workspace.current_dir // \"\"'); dir=$(echo \"$full_dir\" | awk -F'/' '{print $NF}'); branch=$(git -C \"$full_dir\" branch --show-current 2>/dev/null); remaining=$(echo \"$input\" | jq -r '.context_window.remaining_percentage // \"\"'); k8s=$(kubectl config current-context 2>/dev/null); fg=\"235;219;178\"; o=\"175;58;3\"; y=\"181;118;20\"; a=\"66;123;88\"; bl=\"7;102;120\"; bg1=\"60;56;54\"; prev=\"\"; if [ -n \"$k8s\" ]; then printf \"\\033[48;2;${o}m\\033[38;2;${fg}m ${k8s} \"; prev=$o; fi; printf \"\\033[48;2;${y}m\"; [ -n \"$prev\" ] && printf \"\\033[38;2;${prev}m\"; printf \"\\033[38;2;${fg}m ${dir} \"; prev=$y; if [ -n \"$branch\" ]; then printf \"\\033[48;2;${a}m\\033[38;2;${prev}m\\033[38;2;${fg}m  ${branch} \"; prev=$a; fi; if [ -n \"$remaining\" ]; then printf \"\\033[48;2;${bl}m\\033[38;2;${prev}m\\033[38;2;${fg}m ${remaining}%% \"; prev=$bl; fi; printf \"\\033[48;2;${bg1}m\\033[38;2;${prev}m\\033[38;2;${fg}m ${model} \\033[0m\\033[38;2;${bg1}m\\033[0m\""
+  },
+  "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "autoUpdatesChannel": "latest",
+  "tui": "fullscreen",
+  "theme": "auto",
+  "editorMode": "vim"
+}
